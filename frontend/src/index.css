@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@config "../tailwind.config.js";
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 215 90% 15%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 90% 15%;
+    --primary: 194 100% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 90% 22%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 210 20% 96%;
+    --muted-foreground: 215 16% 50%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 153 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --border: 214 20% 91%;
+    --input: 214 20% 91%;
+    --ring: 194 100% 47%;
+    --canvas: 214 30% 95%;
+    --radius: 0.875rem;
+  }
+
+  .dark {
+    --background: 220 45% 9%;
+    --foreground: 210 40% 95%;
+    --card: 218 35% 13%;
+    --card-foreground: 210 40% 95%;
+    --primary: 194 100% 47%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 215 70% 35%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 217 30% 18%;
+    --muted-foreground: 215 18% 58%;
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 153 50% 36%;
+    --success-foreground: 0 0% 100%;
+    --border: 217 28% 20%;
+    --input: 217 28% 20%;
+    --ring: 194 100% 47%;
+    --canvas: 220 45% 7%;
+  }
+}
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+    @apply border-border;
+  }
+  html, body, #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: hsl(var(--canvas));
+    color: hsl(var(--foreground));
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
